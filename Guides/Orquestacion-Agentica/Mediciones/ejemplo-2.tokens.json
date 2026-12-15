@@ -1,0 +1,172 @@
+{
+  "agentes": [
+    {
+      "agente": "hilo principal",
+      "profundidad": 0,
+      "descripcion": "",
+      "lanzado_por": "",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 10,
+      "entrada": 20,
+      "cache_escr": 16341,
+      "cache_lect": 385022,
+      "salida": 1984,
+      "procesados": 403367,
+      "herramientas": 9,
+      "lanzamientos": 8
+    },
+    {
+      "agente": "ag-a-orquestador-cuento",
+      "profundidad": 1,
+      "descripcion": "Aceptación del texto",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 4537,
+      "cache_lect": 12562,
+      "salida": 1628,
+      "procesados": 18733,
+      "herramientas": 3,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-c-redactor-cuentos",
+      "profundidad": 1,
+      "descripcion": "Redactar el cuento",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 4942,
+      "cache_lect": 13696,
+      "salida": 1862,
+      "procesados": 20506,
+      "herramientas": 2,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-b-orquestador-web",
+      "profundidad": 1,
+      "descripcion": "Encargo de la página",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 4214,
+      "cache_lect": 10780,
+      "salida": 951,
+      "procesados": 15951,
+      "herramientas": 2,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-e-disenador-web",
+      "profundidad": 1,
+      "descripcion": "Maquetar la página",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 5756,
+      "cache_lect": 14527,
+      "salida": 2126,
+      "procesados": 22415,
+      "herramientas": 3,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-a-orquestador-cuento",
+      "profundidad": 1,
+      "descripcion": "Encargo del texto",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 2,
+      "entrada": 4,
+      "cache_escr": 5181,
+      "cache_lect": 4258,
+      "salida": 924,
+      "procesados": 10367,
+      "herramientas": 1,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-d-revisor-ortografico",
+      "profundidad": 1,
+      "descripcion": "Revisar ortografía",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 4884,
+      "cache_lect": 13434,
+      "salida": 2008,
+      "procesados": 20332,
+      "herramientas": 3,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-f-disenador-grafico",
+      "profundidad": 1,
+      "descripcion": "Ilustrar la página",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 4,
+      "entrada": 8,
+      "cache_escr": 23613,
+      "cache_lect": 33619,
+      "salida": 18574,
+      "procesados": 75814,
+      "herramientas": 7,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-b-orquestador-web",
+      "profundidad": 1,
+      "descripcion": "Aceptación de la página",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 12367,
+      "cache_lect": 21558,
+      "salida": 801,
+      "procesados": 34732,
+      "herramientas": 4,
+      "lanzamientos": 0
+    }
+  ],
+  "total": {
+    "agente": "TOTAL",
+    "profundidad": "",
+    "descripcion": "",
+    "lanzado_por": "",
+    "modelos": [],
+    "solicitudes": 34,
+    "entrada": 68,
+    "cache_escr": 81835,
+    "cache_lect": 509456,
+    "salida": 30858,
+    "procesados": 622217,
+    "herramientas": 34,
+    "lanzamientos": 8
+  }
+}

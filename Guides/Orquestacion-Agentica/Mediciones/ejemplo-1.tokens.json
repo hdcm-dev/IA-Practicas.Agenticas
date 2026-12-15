@@ -1,0 +1,138 @@
+{
+  "agentes": [
+    {
+      "agente": "hilo principal",
+      "profundidad": 0,
+      "descripcion": "",
+      "lanzado_por": "",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 4,
+      "entrada": 8,
+      "cache_escr": 12641,
+      "cache_lect": 127122,
+      "salida": 776,
+      "procesados": 140547,
+      "herramientas": 3,
+      "lanzamientos": 2
+    },
+    {
+      "agente": "ag-d-revisor-ortografico",
+      "profundidad": 2,
+      "descripcion": "Revisar el cuento",
+      "lanzado_por": "ag-a-orquestador-cuento",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 5887,
+      "cache_lect": 12618,
+      "salida": 2187,
+      "procesados": 20698,
+      "herramientas": 3,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-a-orquestador-cuento",
+      "profundidad": 1,
+      "descripcion": "AG-A cuento",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 6,
+      "entrada": 12,
+      "cache_escr": 11449,
+      "cache_lect": 46802,
+      "salida": 1635,
+      "procesados": 59898,
+      "herramientas": 5,
+      "lanzamientos": 2
+    },
+    {
+      "agente": "ag-c-redactor-cuentos",
+      "profundidad": 2,
+      "descripcion": "Redactar el cuento",
+      "lanzado_por": "ag-a-orquestador-cuento",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 7250,
+      "cache_lect": 10778,
+      "salida": 1576,
+      "procesados": 19610,
+      "herramientas": 2,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-e-disenador-web",
+      "profundidad": 2,
+      "descripcion": "Maquetar la página",
+      "lanzado_por": "ag-b-orquestador-web",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 3,
+      "entrada": 6,
+      "cache_escr": 6480,
+      "cache_lect": 13701,
+      "salida": 1952,
+      "procesados": 22139,
+      "herramientas": 3,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-f-disenador-grafico",
+      "profundidad": 2,
+      "descripcion": "Ilustrar la página",
+      "lanzado_por": "ag-b-orquestador-web",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 4,
+      "entrada": 8,
+      "cache_escr": 18157,
+      "cache_lect": 28640,
+      "salida": 12156,
+      "procesados": 58961,
+      "herramientas": 7,
+      "lanzamientos": 0
+    },
+    {
+      "agente": "ag-b-orquestador-web",
+      "profundidad": 1,
+      "descripcion": "AG-B web",
+      "lanzado_por": "hilo principal",
+      "modelos": [
+        "claude-sonnet-5-5"
+      ],
+      "solicitudes": 7,
+      "entrada": 14,
+      "cache_escr": 14628,
+      "cache_lect": 68461,
+      "salida": 1792,
+      "procesados": 84895,
+      "herramientas": 6,
+      "lanzamientos": 2
+    }
+  ],
+  "total": {
+    "agente": "TOTAL",
+    "profundidad": "",
+    "descripcion": "",
+    "lanzado_por": "",
+    "modelos": [],
+    "solicitudes": 30,
+    "entrada": 60,
+    "cache_escr": 76492,
+    "cache_lect": 308122,
+    "salida": 22074,
+    "procesados": 406748,
+    "herramientas": 29,
+    "lanzamientos": 6
+  }
+}

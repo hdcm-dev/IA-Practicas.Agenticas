@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-labelledby="t-portada">
+<title id="t-portada">Un gato astuto con botas y sombrero con pluma hace una reverencia frente a un molino al atardecer.</title>
+<rect width="400" height="220" fill="var(--acento,#2E6F95)" opacity=".35"/>
+<circle cx="290" cy="160" r="50" fill="var(--dorado,#E0B040)"/>
+<rect y="175" width="400" height="45" fill="var(--dorado,#E0B040)" opacity=".35"/>
+<path d="M300 180 L315 100 H347 L362 180Z" fill="var(--texto,#1F2A33)" opacity=".85"/>
+<path d="M309 100 H353 L331 72Z" fill="var(--acento-2,#B5342B)"/>
+<rect x="322" y="150" width="18" height="30" rx="8" fill="var(--dorado,#E0B040)"/>
+<g stroke="var(--texto,#1F2A33)" stroke-width="5" stroke-linecap="round"><path d="M331 100 L291 60M331 100 L371 140M331 100 L371 60M331 100 L291 140"/></g>
+<circle cx="331" cy="100" r="6" fill="var(--acento-2,#B5342B)"/>
+<g transform="translate(140 200) rotate(14)">
+<path d="M18 -30 Q55 -35 45 -75" stroke="var(--texto,#1F2A33)" stroke-width="8" fill="none" stroke-linecap="round"/>
+<ellipse cy="-42" rx="22" ry="32" fill="var(--texto,#1F2A33)"/>
+<path d="M-20 -50 Q-40 -30 -30 -15" stroke="var(--texto,#1F2A33)" stroke-width="8" fill="none" stroke-linecap="round"/>
+<rect x="-20" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="5" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="-22" y="-24" width="19" height="6" rx="2" fill="var(--dorado,#E0B040)"/>
+<rect x="3" y="-24" width="19" height="6" rx="2" fill="var(--dorado,#E0B040)"/>
+<circle cy="-86" r="19" fill="var(--texto,#1F2A33)"/>
+<path d="M-18 -92 L-21 -110 L-7 -100ZM18 -92 L21 -110 L7 -100Z" fill="var(--texto,#1F2A33)"/>
+<circle cx="-7" cy="-86" r="3" fill="var(--dorado,#E0B040)"/><circle cx="7" cy="-86" r="3" fill="var(--dorado,#E0B040)"/>
+<path d="M-4 -78 Q0 -74 4 -78" stroke="var(--fondo,#F7EBD0)" stroke-width="1.5" fill="none"/>
+<ellipse cy="-101" rx="25" ry="5" fill="var(--acento-2,#B5342B)"/>
+<path d="M-13 -101 L-10 -120 H10 L13 -101Z" fill="var(--acento-2,#B5342B)"/>
+<path d="M8 -118 Q35 -140 28 -105" stroke="var(--dorado,#E0B040)" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+</svg>
