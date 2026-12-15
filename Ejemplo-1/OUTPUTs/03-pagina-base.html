@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El gato con botas</title>
+<style>
+:root {
+  --fondo: #F6EBD3;
+  --texto: #2B2118;
+  --acento: #B3392F;
+  --acento-2: #3E6B48;
+  --dorado: #E3B448;
+  --marco: #E3B448;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #1F1A14;
+    --texto: #F6EBD3;
+    --acento: #E3B448;
+    --acento-2: #7DB588;
+    --dorado: #E3B448;
+    --marco: #3E6B48;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+header, main, footer {
+  max-width: 65ch;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+header { text-align: center; border-bottom: 4px solid var(--acento); }
+h1 { color: var(--acento); font-size: 2.4rem; line-height: 1.2; margin: 0.5rem 0 1rem; }
+section { margin: 2.5rem 0; }
+section p { margin: 1rem 0 0; }
+figure.ilustracion {
+  margin: 0 auto;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 3px solid var(--marco);
+  border-radius: 8px;
+  overflow: hidden;
+}
+figure.ilustracion svg, figure.ilustracion img { width: 100%; height: 100%; display: block; }
+footer { text-align: center; color: var(--acento-2); font-style: italic; border-top: 2px solid var(--acento-2); }
+</style>
+</head>
+<body>
+<header>
+  <h1>El gato con botas</h1>
+  <figure class="ilustracion">
+    <!-- ILUSTRACION: portada -->
+  </figure>
+</header>
+<main>
+  <section>
+    <figure class="ilustracion">
+      <!-- ILUSTRACION: escena-1 -->
+    </figure>
+    <p>Había una vez un molinero que, al morir, dejó a su hijo menor solo un gato. El joven suspiró, muy triste. —No te preocupes, amo —dijo el gato—. Dame un par de botas y un saco. Con ellos, el gato atrapó conejos y perdices y se los llevó al rey. —Se los envía el Marqués de Carabás —decía, haciendo una reverencia. Así, el rey tuvo ganas de conocer a ese marqués.</p>
+  </section>
+  <section>
+    <figure class="ilustracion">
+      <!-- ILUSTRACION: escena-2 -->
+    </figure>
+    <p>Un día, el gato supo que el rey pasearía en carroza junto al río. —Báñate allí, amo —susurró. El joven se metió en el agua, y el gato escondió su ropa vieja. Cuando llegó la carroza, el gato gritó: —¡Socorro! ¡Se ahoga el Marqués de Carabás! El rey mandó rescatarlo y le regaló ropas finas. Con ellas puestas, el muchacho se veía tan elegante que la princesa lo miró encantada.</p>
+  </section>
+  <section>
+    <figure class="ilustracion">
+      <!-- ILUSTRACION: escena-3 -->
+    </figure>
+    <p>Mientras la carroza avanzaba, el gato corrió hasta un castillo que pertenecía a un ogro. —Dicen que puedes volverte cualquier animal —le dijo. —¡Claro! —rugió el ogro, y se transformó en un ratón. De un salto, el gato se lo comió. Cuando llegó el rey, lo recibió en la puerta: —¡Bienvenidos al castillo del Marqués de Carabás! El joven se casó con la princesa, y el gato vivió feliz entre almohadones.</p>
+  </section>
+</main>
+<footer>
+  <p>Versión libre del cuento de Charles Perrault (1697)</p>
+</footer>
+</body>
+</html>

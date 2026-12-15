@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El gato con botas</title>
+<style>
+  :root {
+    --fondo: #F7EBD0;
+    --texto: #1F2A33;
+    --acento: #2E6F95;
+    --acento-2: #B5342B;
+    --dorado: #E0B040;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #16222B;
+      --texto: #F7EBD0;
+      --acento: #7DB6D9;
+      --acento-2: #E8766C;
+      --dorado: #E0B040;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    line-height: 1.6;
+  }
+  header, main, footer {
+    max-width: 65ch;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+  }
+  header { text-align: center; border-bottom: 4px solid var(--dorado); }
+  h1 { color: var(--acento-2); font-size: 2.4rem; line-height: 1.2; margin: 0 0 1rem; }
+  section { margin: 2.5rem 0; }
+  section p { margin: 0; }
+  main section:first-of-type p::first-letter {
+    float: left;
+    font-size: 3.6rem;
+    line-height: .85;
+    padding: .25rem .5rem 0 0;
+    color: var(--acento-2);
+    font-weight: bold;
+  }
+  figure.ilustracion {
+    margin: 0 0 1.4rem;
+    border: 3px solid var(--dorado);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(31, 42, 51, .25);
+  }
+  figure.ilustracion svg { display: block; width: 100%; height: auto; }
+  footer {
+    border-top: 4px solid var(--dorado);
+    color: var(--acento);
+    font-size: 1rem;
+    text-align: center;
+  }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>El gato con botas</h1>
+  <figure class="ilustracion">
+    <svg viewBox="0 0 400 220" role="img" aria-labelledby="t-portada">
+<title id="t-portada">Un gato astuto con botas y sombrero con pluma hace una reverencia frente a un molino al atardecer.</title>
+<rect width="400" height="220" fill="var(--acento,#2E6F95)" opacity=".35"/>
+<circle cx="290" cy="160" r="50" fill="var(--dorado,#E0B040)"/>
+<rect y="175" width="400" height="45" fill="var(--dorado,#E0B040)" opacity=".35"/>
+<path d="M300 180 L315 100 H347 L362 180Z" fill="var(--texto,#1F2A33)" opacity=".85"/>
+<path d="M309 100 H353 L331 72Z" fill="var(--acento-2,#B5342B)"/>
+<rect x="322" y="150" width="18" height="30" rx="8" fill="var(--dorado,#E0B040)"/>
+<g stroke="var(--texto,#1F2A33)" stroke-width="5" stroke-linecap="round"><path d="M331 100 L291 60M331 100 L371 140M331 100 L371 60M331 100 L291 140"/></g>
+<circle cx="331" cy="100" r="6" fill="var(--acento-2,#B5342B)"/>
+<g transform="translate(140 200) rotate(14)">
+<path d="M18 -30 Q55 -35 45 -75" stroke="var(--texto,#1F2A33)" stroke-width="8" fill="none" stroke-linecap="round"/>
+<ellipse cy="-42" rx="22" ry="32" fill="var(--texto,#1F2A33)"/>
+<path d="M-20 -50 Q-40 -30 -30 -15" stroke="var(--texto,#1F2A33)" stroke-width="8" fill="none" stroke-linecap="round"/>
+<rect x="-20" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="5" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="-22" y="-24" width="19" height="6" rx="2" fill="var(--dorado,#E0B040)"/>
+<rect x="3" y="-24" width="19" height="6" rx="2" fill="var(--dorado,#E0B040)"/>
+<circle cy="-86" r="19" fill="var(--texto,#1F2A33)"/>
+<path d="M-18 -92 L-21 -110 L-7 -100ZM18 -92 L21 -110 L7 -100Z" fill="var(--texto,#1F2A33)"/>
+<circle cx="-7" cy="-86" r="3" fill="var(--dorado,#E0B040)"/><circle cx="7" cy="-86" r="3" fill="var(--dorado,#E0B040)"/>
+<path d="M-4 -78 Q0 -74 4 -78" stroke="var(--fondo,#F7EBD0)" stroke-width="1.5" fill="none"/>
+<ellipse cy="-101" rx="25" ry="5" fill="var(--acento-2,#B5342B)"/>
+<path d="M-13 -101 L-10 -120 H10 L13 -101Z" fill="var(--acento-2,#B5342B)"/>
+<path d="M8 -118 Q35 -140 28 -105" stroke="var(--dorado,#E0B040)" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+</svg>
+  </figure>
+</header>
+<main>
+  <section>
+    <figure class="ilustracion">
+      <svg viewBox="0 0 400 220" role="img" aria-labelledby="t-escena-1">
+<title id="t-escena-1">El gato con botas y un saco al hombro ofrece conejos y perdices al rey en su trono, mientras el joven molinero mira desde atrás.</title>
+<rect width="400" height="220" fill="var(--acento,#2E6F95)" opacity=".3"/>
+<rect y="180" width="400" height="40" fill="var(--dorado,#E0B040)" opacity=".4"/>
+<rect x="300" y="60" width="60" height="120" rx="10" fill="var(--dorado,#E0B040)"/>
+<rect x="290" y="130" width="80" height="14" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="300" y="144" width="12" height="36" fill="var(--texto,#1F2A33)"/><rect x="348" y="144" width="12" height="36" fill="var(--texto,#1F2A33)"/>
+<rect x="310" y="95" width="40" height="40" rx="8" fill="var(--acento-2,#B5342B)"/>
+<circle cx="330" cy="82" r="13" fill="#F7EBD0"/>
+<path d="M317 74 L320 56 L326 66 L330 54 L334 66 L340 56 L343 74Z" fill="var(--dorado,#E0B040)" stroke="var(--texto,#1F2A33)" stroke-width="1.5"/>
+<circle cx="326" cy="83" r="1.8" fill="var(--texto,#1F2A33)"/><circle cx="334" cy="83" r="1.8" fill="var(--texto,#1F2A33)"/>
+<g transform="translate(50 200)">
+<rect x="-12" y="-62" width="24" height="42" rx="8" fill="var(--acento,#2E6F95)"/>
+<circle cy="-76" r="14" fill="#F7EBD0"/>
+<path d="M-14 -80 Q0 -98 14 -80Z" fill="var(--texto,#1F2A33)"/>
+<circle cx="-5" cy="-75" r="1.8" fill="var(--texto,#1F2A33)"/><circle cx="5" cy="-75" r="1.8" fill="var(--texto,#1F2A33)"/>
+<rect x="-10" y="-20" width="8" height="20" fill="var(--texto,#1F2A33)"/><rect x="2" y="-20" width="8" height="20" fill="var(--texto,#1F2A33)"/>
+</g>
+<g transform="translate(200 205) scale(.95)">
+<path d="M18 -30 Q55 -35 45 -70" stroke="var(--texto,#1F2A33)" stroke-width="8" fill="none" stroke-linecap="round"/>
+<ellipse cy="-42" rx="22" ry="32" fill="var(--texto,#1F2A33)"/>
+<ellipse cx="-20" cy="-72" rx="20" ry="15" fill="var(--dorado,#E0B040)" stroke="var(--texto,#1F2A33)" stroke-width="2"/>
+<path d="M-30 -86 Q-20 -96 -10 -86" stroke="var(--texto,#1F2A33)" stroke-width="2" fill="none"/>
+<path d="M-20 -50 Q35 -60 38 -48" stroke="var(--texto,#1F2A33)" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="-20" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="5" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<circle cy="-86" r="19" fill="var(--texto,#1F2A33)"/>
+<path d="M-18 -92 L-21 -110 L-7 -100ZM18 -92 L21 -110 L7 -100Z" fill="var(--texto,#1F2A33)"/>
+<circle cx="-7" cy="-86" r="3" fill="var(--dorado,#E0B040)"/><circle cx="7" cy="-86" r="3" fill="var(--dorado,#E0B040)"/>
+<ellipse cy="-101" rx="25" ry="5" fill="var(--acento-2,#B5342B)"/>
+<path d="M-13 -101 L-10 -120 H10 L13 -101Z" fill="var(--acento-2,#B5342B)"/>
+<path d="M8 -118 Q35 -140 28 -105" stroke="var(--dorado,#E0B040)" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g fill="var(--texto,#1F2A33)" opacity=".8">
+<ellipse cx="255" cy="196" rx="14" ry="7"/><path d="M262 192 L266 176 L270 192Z"/>
+<ellipse cx="282" cy="200" rx="9" ry="6" fill="var(--acento-2,#B5342B)"/>
+</g>
+</svg>
+    </figure>
+    <p>Cuando el molinero murió, a su hijo menor sólo le quedó un gato. El muchacho suspiró, muy triste. —No te aflijas, amo —dijo el gato—. Dame unas botas y un saco, y ya verás. Con ellos cazó conejos y perdices, y se los llevó al rey. —Se los manda el Marqués de Carabás —decía, haciendo una gran reverencia.</p>
+  </section>
+  <section>
+    <figure class="ilustracion">
+      <svg viewBox="0 0 400 220" role="img" aria-labelledby="t-escena-2">
+<title id="t-escena-2">El joven se baña en el río, los guardias del rey acuden, y el gato grita desde la orilla junto a la carroza real y la princesa.</title>
+<rect width="400" height="220" fill="var(--acento,#2E6F95)" opacity=".3"/>
+<rect y="110" width="400" height="110" fill="var(--dorado,#E0B040)" opacity=".4"/>
+<rect x="15" y="135" width="190" height="75" rx="30" fill="var(--acento,#2E6F95)"/>
+<g stroke="var(--fondo,#F7EBD0)" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8"><path d="M40 190 q10 -8 20 0 t20 0M130 195 q10 -8 20 0 t20 0M50 150 q10 -8 20 0 t20 0"/></g>
+<g transform="translate(125 175)">
+<circle cy="-14" r="14" fill="#F7EBD0"/>
+<path d="M-14 -18 Q0 -36 14 -18Z" fill="var(--texto,#1F2A33)"/>
+<circle cx="-5" cy="-13" r="1.8" fill="var(--texto,#1F2A33)"/><circle cx="5" cy="-13" r="1.8" fill="var(--texto,#1F2A33)"/>
+<path d="M-14 4 L-28 -26M14 4 L28 -26" stroke="#F7EBD0" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M105 188 q10 -8 20 0 t20 0 t20 0" stroke="var(--fondo,#F7EBD0)" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="var(--texto,#1F2A33)">
+<g transform="translate(40 128)"><rect x="-8" y="-34" width="16" height="30" rx="5" fill="var(--acento-2,#B5342B)"/><circle cy="-42" r="9" fill="#F7EBD0"/><path d="M-10 -44 H10 L8 -54 H-8Z" fill="var(--dorado,#E0B040)"/><rect x="-6" y="-4" width="5" height="12"/><rect x="2" y="-4" width="5" height="12"/><path d="M16 -60 V8" stroke="var(--texto,#1F2A33)" stroke-width="2.5"/></g>
+<g transform="translate(85 124)"><rect x="-8" y="-34" width="16" height="30" rx="5" fill="var(--acento-2,#B5342B)"/><circle cy="-42" r="9" fill="#F7EBD0"/><path d="M-10 -44 H10 L8 -54 H-8Z" fill="var(--dorado,#E0B040)"/><rect x="-6" y="-4" width="5" height="12"/><rect x="2" y="-4" width="5" height="12"/><path d="M16 -60 V8" stroke="var(--texto,#1F2A33)" stroke-width="2.5"/></g>
+</g>
+<g transform="translate(250 205) scale(.62)">
+<path d="M18 -30 Q55 -35 45 -70" stroke="var(--texto,#1F2A33)" stroke-width="9" fill="none" stroke-linecap="round"/>
+<ellipse cy="-42" rx="22" ry="32" fill="var(--texto,#1F2A33)"/>
+<path d="M-18 -60 L-40 -110" stroke="var(--texto,#1F2A33)" stroke-width="8" stroke-linecap="round"/>
+<rect x="-20" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="5" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<circle cy="-86" r="19" fill="var(--texto,#1F2A33)"/>
+<path d="M-18 -92 L-21 -110 L-7 -100ZM18 -92 L21 -110 L7 -100Z" fill="var(--texto,#1F2A33)"/>
+<circle cx="-7" cy="-90" r="3" fill="var(--dorado,#E0B040)"/><circle cx="7" cy="-90" r="3" fill="var(--dorado,#E0B040)"/>
+<ellipse cy="-76" rx="6" ry="7" fill="var(--acento-2,#B5342B)"/>
+<ellipse cy="-101" rx="25" ry="5" fill="var(--acento-2,#B5342B)"/>
+<path d="M-13 -101 L-10 -120 H10 L13 -101Z" fill="var(--acento-2,#B5342B)"/>
+<path d="M8 -118 Q35 -140 28 -105" stroke="var(--dorado,#E0B040)" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(325 185)">
+<rect x="-50" y="-60" width="100" height="45" rx="10" fill="var(--acento-2,#B5342B)"/>
+<rect x="-50" y="-66" width="100" height="8" rx="3" fill="var(--dorado,#E0B040)"/>
+<circle cx="-4" cy="-52" r="12" fill="#F7EBD0"/>
+<path d="M-14 -61 L-12 -76 L-8 -68 L-4 -78 L0 -68 L4 -76 L6 -61Z" fill="var(--dorado,#E0B040)"/>
+<path d="M-16 -42 Q-4 -62 8 -42Z" fill="var(--acento,#2E6F95)"/>
+<path d="M-12 -57 Q-6 -49 0 -57" stroke="var(--texto,#1F2A33)" stroke-width="3" fill="none" opacity=".6"/>
+<circle cx="-30" cy="-12" r="14" fill="var(--texto,#1F2A33)"/><circle cx="30" cy="-12" r="14" fill="var(--texto,#1F2A33)"/>
+<circle cx="-30" cy="-12" r="5" fill="var(--dorado,#E0B040)"/><circle cx="30" cy="-12" r="5" fill="var(--dorado,#E0B040)"/>
+</g>
+</svg>
+    </figure>
+    <p>Un día, el gato supo que el rey pasearía junto al río. —Amo, bañate ahí —pidió—. Confiá en mí. El joven se zambulló. Entonces el gato gritó: —¡Socorro! ¡El Marqués de Carabás se ahoga! El rey mandó a sus guardias a rescatarlo y le regaló ropa elegante. Con su traje nuevo, el joven se veía tan apuesto que la princesa no podía dejar de mirarlo.</p>
+  </section>
+  <section>
+    <figure class="ilustracion">
+      <svg viewBox="0 0 400 220" role="img" aria-labelledby="t-escena-3">
+<title id="t-escena-3">El gato frente al castillo del ogro mira a un ratoncito en el suelo, a punto de atraparlo de un salto.</title>
+<rect width="400" height="220" fill="var(--acento,#2E6F95)" opacity=".3"/>
+<circle cx="60" cy="45" r="22" fill="var(--dorado,#E0B040)"/>
+<rect y="185" width="400" height="35" fill="var(--dorado,#E0B040)" opacity=".4"/>
+<g fill="var(--texto,#1F2A33)" opacity=".85">
+<rect x="235" y="85" width="140" height="100"/>
+<rect x="220" y="55" width="40" height="130"/><rect x="350" y="55" width="40" height="130"/>
+<path d="M220 55 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h-40Z M350 55 h8 v-10 h8 v10 h8 v-10 h8 v10 h-32Z"/>
+<path d="M260 85 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h8 v10 h-120Z"/>
+</g>
+<path d="M285 185 V140 a20 20 0 0 1 40 0 V185Z" fill="var(--acento-2,#B5342B)"/>
+<rect x="228" y="80" width="10" height="18" rx="5" fill="var(--dorado,#E0B040)"/><rect x="362" y="80" width="10" height="18" rx="5" fill="var(--dorado,#E0B040)"/>
+<path d="M240 55 V30 L262 38 L240 46" fill="var(--acento-2,#B5342B)" stroke="var(--texto,#1F2A33)" stroke-width="2"/>
+<g transform="translate(110 200) rotate(-8)">
+<path d="M18 -30 Q60 -30 50 -62" stroke="var(--texto,#1F2A33)" stroke-width="8" fill="none" stroke-linecap="round"/>
+<ellipse cy="-42" rx="22" ry="32" fill="var(--texto,#1F2A33)"/>
+<path d="M15 -50 Q38 -45 48 -30" stroke="var(--texto,#1F2A33)" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="-20" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="5" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<circle cy="-86" r="19" fill="var(--texto,#1F2A33)"/>
+<path d="M-18 -92 L-21 -110 L-7 -100ZM18 -92 L21 -110 L7 -100Z" fill="var(--texto,#1F2A33)"/>
+<circle cx="-4" cy="-86" r="3" fill="var(--dorado,#E0B040)"/><circle cx="10" cy="-86" r="3" fill="var(--dorado,#E0B040)"/>
+<ellipse cy="-101" rx="25" ry="5" fill="var(--acento-2,#B5342B)"/>
+<path d="M-13 -101 L-10 -120 H10 L13 -101Z" fill="var(--acento-2,#B5342B)"/>
+<path d="M8 -118 Q35 -140 28 -105" stroke="var(--dorado,#E0B040)" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(200 205)">
+<ellipse rx="13" ry="8" fill="var(--texto,#1F2A33)" opacity=".6"/>
+<circle cx="-12" cy="-4" r="6" fill="var(--texto,#1F2A33)" opacity=".6"/>
+<circle cx="-12" cy="-10" r="4" fill="var(--acento-2,#B5342B)"/>
+<path d="M13 0 Q28 4 30 -8" stroke="var(--texto,#1F2A33)" stroke-width="2" fill="none"/>
+</g>
+</svg>
+    </figure>
+    <p>Mientras tanto, el gato corrió al castillo de un ogro. —Dicen que podés volverte cualquier animal —le dijo—. ¿Y un ratón? —¡Pan comido! —respondió el ogro, y se convirtió en ratón. El gato lo atrapó de un salto, y el castillo pasó al joven. El rey quedó maravillado. El joven se casó con la princesa, y el gato, con sus botas, vivió feliz.</p>
+  </section>
+</main>
+<footer>
+  <p><em>Versión libre del cuento de Charles Perrault (1697)</em></p>
+</footer>
+</body>
+</html>

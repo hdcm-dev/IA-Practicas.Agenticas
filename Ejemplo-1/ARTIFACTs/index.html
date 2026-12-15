@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El gato con botas</title>
+<style>
+:root {
+  --fondo: #F6EBD3;
+  --texto: #2B2118;
+  --acento: #B3392F;
+  --acento-2: #3E6B48;
+  --dorado: #E3B448;
+  --marco: #E3B448;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #1F1A14;
+    --texto: #F6EBD3;
+    --acento: #E3B448;
+    --acento-2: #7DB588;
+    --dorado: #E3B448;
+    --marco: #3E6B48;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+header, main, footer {
+  max-width: 65ch;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+header { text-align: center; border-bottom: 4px solid var(--acento); }
+h1 { color: var(--acento); font-size: 2.4rem; line-height: 1.2; margin: 0.5rem 0 1.25rem; }
+section { margin: 3rem 0; }
+section p { margin: 1.25rem 0 0; }
+main section:first-child p::first-letter {
+  float: left;
+  font-size: 3.6rem;
+  line-height: 0.85;
+  padding: 0.25rem 0.5rem 0 0;
+  color: var(--acento);
+  font-weight: bold;
+}
+figure.ilustracion {
+  margin: 0 auto;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 3px solid var(--marco);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(43, 33, 24, 0.22);
+}
+figure.ilustracion svg, figure.ilustracion img { width: 100%; height: 100%; display: block; }
+footer { text-align: center; color: var(--acento-2); font-style: italic; border-top: 2px solid var(--acento-2); }
+</style>
+</head>
+<body>
+<header>
+  <h1>El gato con botas</h1>
+  <figure class="ilustracion">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t-portada"><title id="t-portada">El gato con botas, con sombrero de pluma y un saco al hombro, hace una reverencia ante un molino.</title><rect width="400" height="300" fill="var(--fondo,#F6EBD3)"/><circle cx="330" cy="55" r="26" fill="#E3B448"/><path d="M0 235Q120 190 250 225T400 215V300H0Z" fill="var(--acento-2,#3E6B48)"/><g transform="translate(290 120)"><path d="M-34 105L-24 0H24L34 105Z" fill="var(--texto,#2B2118)" opacity=".85"/><path d="M-32 0L0-45L32 0Z" fill="var(--acento,#B3392F)"/><rect x="-8" y="70" width="16" height="35" rx="3" fill="var(--fondo,#F6EBD3)"/><g stroke="var(--texto,#2B2118)" stroke-width="6" stroke-linecap="round"><path d="M0-20L-58-70M0-20L58 30M0-20L50-72M0-20L-50 30"/></g><circle cy="-20" r="6" fill="#E3B448"/></g><g transform="translate(130 205) rotate(18)"><path d="M-18 14Q-60 10-52-30" fill="none" stroke="#E3B448" stroke-width="9" stroke-linecap="round"/><ellipse cy="0" rx="26" ry="34" fill="#E3B448"/><circle cx="4" cy="-48" r="20" fill="#E3B448"/><path d="M-12-62L-14-82L2-68ZM20-64L26-82L8-68Z" fill="#E3B448"/><circle cx="12" cy="-50" r="3" fill="var(--texto,#2B2118)"/><path d="M-12-70Q4-82 22-70L18-88H-8Z" fill="var(--acento,#B3392F)"/><ellipse cx="4" cy="-68" rx="26" ry="5" fill="var(--acento,#B3392F)"/><path d="M14-86Q36-110 40-84" fill="none" stroke="var(--acento-2,#3E6B48)" stroke-width="4"/><circle cx="-24" cy="-12" r="20" fill="var(--acento-2,#3E6B48)"/><rect x="-20" y="30" width="14" height="30" rx="4" fill="var(--acento,#B3392F)"/><rect x="6" y="30" width="14" height="30" rx="4" fill="var(--acento,#B3392F)"/></g></svg>
+  </figure>
+</header>
+<main>
+  <section>
+    <figure class="ilustracion">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t-escena-1"><title id="t-escena-1">El gato con botas hace una reverencia ante el rey en su trono y le entrega conejos y perdices.</title><rect width="400" height="300" fill="var(--fondo,#F6EBD3)"/><rect y="230" width="400" height="70" fill="var(--acento-2,#3E6B48)"/><rect x="40" y="40" width="70" height="120" rx="35" fill="var(--acento-2,#3E6B48)" opacity=".35"/><g transform="translate(300 0)"><rect x="-45" y="90" width="90" height="140" rx="10" fill="var(--acento,#B3392F)"/><rect x="-35" y="60" width="70" height="60" rx="8" fill="var(--acento,#B3392F)"/><path d="M-35 60L-25 35L-10 55L0 30L10 55L25 35L35 60Z" fill="#E3B448"/><circle cy="85" r="16" fill="#E3B448"/><rect x="-26" y="105" width="52" height="70" rx="14" fill="var(--texto,#2B2118)" opacity=".85"/><rect x="-50" y="170" width="100" height="14" rx="5" fill="#E3B448"/></g><g transform="translate(110 205) rotate(20)"><path d="M-18 14Q-60 10-52-30" fill="none" stroke="#E3B448" stroke-width="9" stroke-linecap="round"/><ellipse rx="26" ry="34" fill="#E3B448"/><circle cx="4" cy="-48" r="20" fill="#E3B448"/><path d="M-12-62L-14-82L2-68ZM20-64L26-82L8-68Z" fill="#E3B448"/><circle cx="12" cy="-50" r="3" fill="var(--texto,#2B2118)"/><path d="M-12-70Q4-82 22-70L18-88H-8Z" fill="var(--acento,#B3392F)"/><ellipse cx="4" cy="-68" rx="26" ry="5" fill="var(--acento,#B3392F)"/><path d="M14-86Q36-110 40-84" fill="none" stroke="var(--acento-2,#3E6B48)" stroke-width="4"/><rect x="-20" y="30" width="14" height="30" rx="4" fill="var(--acento,#B3392F)"/><rect x="6" y="30" width="14" height="30" rx="4" fill="var(--acento,#B3392F)"/></g><g fill="var(--texto,#2B2118)" opacity=".9"><ellipse cx="205" cy="255" rx="22" ry="12"/><circle cx="224" cy="248" r="8"/><path d="M222 242L220 224L228 242ZM228 242L234 226L233 245Z"/><ellipse cx="170" cy="262" rx="16" ry="10" fill="var(--acento,#B3392F)"/><circle cx="184" cy="257" r="6" fill="var(--acento,#B3392F)"/></g></svg>
+    </figure>
+    <p>Había una vez un molinero que, al morir, dejó a su hijo menor solo un gato. El joven suspiró, muy triste. —No te preocupes, amo —dijo el gato—. Dame un par de botas y un saco. Con ellos, el gato atrapó conejos y perdices y se los llevó al rey. —Se los envía el Marqués de Carabás —decía, haciendo una reverencia. Así, el rey tuvo ganas de conocer a ese marqués.</p>
+  </section>
+  <section>
+    <figure class="ilustracion">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t-escena-2"><title id="t-escena-2">El joven se baña en el río mientras el gato grita pidiendo ayuda frente a la carroza del rey.</title><rect width="400" height="300" fill="var(--fondo,#F6EBD3)"/><rect y="150" width="400" height="150" fill="var(--acento-2,#3E6B48)" opacity=".45"/><path d="M0 200Q100 180 200 200T400 200V260H0Z" fill="var(--acento-2,#3E6B48)"/><g fill="none" stroke="var(--fondo,#F6EBD3)" stroke-width="3" stroke-linecap="round"><path d="M180 235q15-8 30 0t30 0"/><path d="M130 255q15-8 30 0t30 0"/></g><circle cx="215" cy="215" r="17" fill="#E3B448"/><path d="M200 222Q215 232 230 222" fill="none" stroke="var(--texto,#2B2118)" stroke-width="3"/><path d="M240 205L262 175M190 205L170 170" stroke="#E3B448" stroke-width="8" stroke-linecap="round"/><g transform="translate(300 105)"><rect x="-40" y="0" width="80" height="40" rx="10" fill="var(--acento,#B3392F)"/><path d="M-30 0Q0-30 30 0Z" fill="#E3B448"/><circle cx="-24" cy="46" r="14" fill="var(--texto,#2B2118)"/><circle cx="24" cy="46" r="14" fill="var(--texto,#2B2118)"/><circle cx="-24" cy="46" r="5" fill="#E3B448"/><circle cx="24" cy="46" r="5" fill="#E3B448"/></g><g transform="translate(75 175)"><path d="M-18 14Q-60 10-52-30" fill="none" stroke="#E3B448" stroke-width="9" stroke-linecap="round"/><ellipse rx="26" ry="34" fill="#E3B448"/><circle cx="4" cy="-48" r="20" fill="#E3B448"/><path d="M-12-62L-14-82L2-68ZM20-64L26-82L8-68Z" fill="#E3B448"/><ellipse cx="10" cy="-42" rx="6" ry="8" fill="var(--texto,#2B2118)"/><path d="M-12-70Q4-82 22-70L18-88H-8Z" fill="var(--acento,#B3392F)"/><ellipse cx="4" cy="-68" rx="26" ry="5" fill="var(--acento,#B3392F)"/><path d="M24 0L58-50" stroke="#E3B448" stroke-width="9" stroke-linecap="round"/><rect x="-20" y="30" width="14" height="30" rx="4" fill="var(--acento,#B3392F)"/><rect x="6" y="30" width="14" height="30" rx="4" fill="var(--acento,#B3392F)"/></g><g fill="var(--texto,#2B2118)"><path d="M120 70h60a8 8 0 0 1 8 8v22a8 8 0 0 1-8 8h-40l-14 12v-12h-6a8 8 0 0 1-8-8V78a8 8 0 0 1 8-8Z" opacity=".12"/></g><text x="150" y="98" font-family="Georgia,serif" font-size="22" font-weight="bold" text-anchor="middle" fill="var(--acento,#B3392F)">¡Socorro!</text></svg>
+    </figure>
+    <p>Un día, el gato supo que el rey pasearía en carroza junto al río. —Báñate allí, amo —susurró. El joven se metió en el agua, y el gato escondió su ropa vieja. Cuando llegó la carroza, el gato gritó: —¡Socorro! ¡Se ahoga el Marqués de Carabás! El rey mandó rescatarlo y le regaló ropas finas. Con ellas puestas, el muchacho se veía tan elegante que la princesa lo miró encantada.</p>
+  </section>
+  <section>
+    <figure class="ilustracion">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t-escena-3"><title id="t-escena-3">El gato con botas está frente al castillo del ogro, con un ratón a sus pies.</title><rect width="400" height="300" fill="var(--fondo,#F6EBD3)"/><circle cx="60" cy="55" r="24" fill="#E3B448"/><path d="M0 230Q150 200 400 235V300H0Z" fill="var(--acento-2,#3E6B48)"/><g transform="translate(290 0)"><rect x="-80" y="120" width="40" height="110" fill="var(--texto,#2B2118)" opacity=".85"/><rect x="40" y="120" width="40" height="110" fill="var(--texto,#2B2118)" opacity=".85"/><rect x="-45" y="90" width="90" height="140" fill="var(--texto,#2B2118)"/><path d="M-85 120L-60 85L-35 120ZM35 120L60 85L85 120ZM-50 90L0 35L50 90Z" fill="var(--acento,#B3392F)"/><path d="M-20 230V185a20 20 0 0 1 40 0V230Z" fill="#E3B448"/><rect x="-6" y="115" width="12" height="26" rx="6" fill="#E3B448"/><rect x="-66" y="150" width="12" height="22" rx="6" fill="#E3B448"/><rect x="54" y="150" width="12" height="22" rx="6" fill="#E3B448"/></g><g transform="translate(110 215)"><path d="M-18 14Q-60 10-52-30" fill="none" stroke="#E3B448" stroke-width="9" stroke-linecap="round"/><ellipse rx="26" ry="34" fill="#E3B448"/><circle cx="4" cy="-48" r="20" fill="#E3B448"/><path d="M-12-62L-14-82L2-68ZM20-64L26-82L8-68Z" fill="#E3B448"/><circle cx="12" cy="-50" r="3" fill="var(--texto,#2B2118)"/><path d="M-12-70Q4-82 22-70L18-88H-8Z" fill="var(--acento,#B3392F)"/><ellipse cx="4" cy="-68" rx="26" ry="5" fill="var(--acento,#B3392F)"/><path d="M14-86Q36-110 40-84" fill="none" stroke="var(--acento-2,#3E6B48)" stroke-width="4"/><rect x="-20" y="30" width="14" height="30" rx="4" fill="var(--acento,#B3392F)"/><rect x="6" y="30" width="14" height="30" rx="4" fill="var(--acento,#B3392F)"/></g><g transform="translate(190 268)" fill="var(--texto,#2B2118)"><ellipse rx="14" ry="8"/><circle cx="12" cy="-3" r="6"/><circle cx="14" cy="-9" r="4"/><circle cx="9" cy="-9" r="4"/><path d="M-14 0Q-30 0-32 -10" fill="none" stroke="var(--texto,#2B2118)" stroke-width="2"/></g></svg>
+    </figure>
+    <p>Mientras la carroza avanzaba, el gato corrió hasta un castillo que pertenecía a un ogro. —Dicen que puedes volverte cualquier animal —le dijo. —¡Claro! —rugió el ogro, y se transformó en un ratón. De un salto, el gato se lo comió. Cuando llegó el rey, lo recibió en la puerta: —¡Bienvenidos al castillo del Marqués de Carabás! El joven se casó con la princesa, y el gato vivió feliz entre almohadones.</p>
+  </section>
+</main>
+<footer>
+  <p>Versión libre del cuento de Charles Perrault (1697)</p>
+</footer>
+</body>
+</html>

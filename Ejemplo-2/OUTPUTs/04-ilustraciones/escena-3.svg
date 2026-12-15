@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-labelledby="t-escena-3">
+<title id="t-escena-3">El gato frente al castillo del ogro mira a un ratoncito en el suelo, a punto de atraparlo de un salto.</title>
+<rect width="400" height="220" fill="var(--acento,#2E6F95)" opacity=".3"/>
+<circle cx="60" cy="45" r="22" fill="var(--dorado,#E0B040)"/>
+<rect y="185" width="400" height="35" fill="var(--dorado,#E0B040)" opacity=".4"/>
+<g fill="var(--texto,#1F2A33)" opacity=".85">
+<rect x="235" y="85" width="140" height="100"/>
+<rect x="220" y="55" width="40" height="130"/><rect x="350" y="55" width="40" height="130"/>
+<path d="M220 55 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h-40Z M350 55 h8 v-10 h8 v10 h8 v-10 h8 v10 h-32Z"/>
+<path d="M260 85 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h8 v10 h8 v-10 h8 v10 h-120Z"/>
+</g>
+<path d="M285 185 V140 a20 20 0 0 1 40 0 V185Z" fill="var(--acento-2,#B5342B)"/>
+<rect x="228" y="80" width="10" height="18" rx="5" fill="var(--dorado,#E0B040)"/><rect x="362" y="80" width="10" height="18" rx="5" fill="var(--dorado,#E0B040)"/>
+<path d="M240 55 V30 L262 38 L240 46" fill="var(--acento-2,#B5342B)" stroke="var(--texto,#1F2A33)" stroke-width="2"/>
+<g transform="translate(110 200) rotate(-8)">
+<path d="M18 -30 Q60 -30 50 -62" stroke="var(--texto,#1F2A33)" stroke-width="8" fill="none" stroke-linecap="round"/>
+<ellipse cy="-42" rx="22" ry="32" fill="var(--texto,#1F2A33)"/>
+<path d="M15 -50 Q38 -45 48 -30" stroke="var(--texto,#1F2A33)" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="-20" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<rect x="5" y="-24" width="15" height="26" rx="4" fill="var(--acento-2,#B5342B)"/>
+<circle cy="-86" r="19" fill="var(--texto,#1F2A33)"/>
+<path d="M-18 -92 L-21 -110 L-7 -100ZM18 -92 L21 -110 L7 -100Z" fill="var(--texto,#1F2A33)"/>
+<circle cx="-4" cy="-86" r="3" fill="var(--dorado,#E0B040)"/><circle cx="10" cy="-86" r="3" fill="var(--dorado,#E0B040)"/>
+<ellipse cy="-101" rx="25" ry="5" fill="var(--acento-2,#B5342B)"/>
+<path d="M-13 -101 L-10 -120 H10 L13 -101Z" fill="var(--acento-2,#B5342B)"/>
+<path d="M8 -118 Q35 -140 28 -105" stroke="var(--dorado,#E0B040)" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(200 205)">
+<ellipse rx="13" ry="8" fill="var(--texto,#1F2A33)" opacity=".6"/>
+<circle cx="-12" cy="-4" r="6" fill="var(--texto,#1F2A33)" opacity=".6"/>
+<circle cx="-12" cy="-10" r="4" fill="var(--acento-2,#B5342B)"/>
+<path d="M13 0 Q28 4 30 -8" stroke="var(--texto,#1F2A33)" stroke-width="2" fill="none"/>
+</g>
+</svg>
