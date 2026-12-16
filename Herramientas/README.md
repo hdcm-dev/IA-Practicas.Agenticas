@@ -40,8 +40,9 @@ Herramientas/verificar.sh
 ```
 
 Lo corre la CI `Verificar` en cada pull request. Comprueba:
-- la sintaxis de los scripts de shell y de Python;
-- el encabezado de cada agente y cada skill (`---` en la primera línea, `name` y `description`);
-- que los especialistas no tengan la herramienta `Agent`;
-- que los enlaces relativos de los Markdown existan;
-- que no haya tokens de acceso versionados.
+- que corra dentro de un repositorio git; si no, falla en lugar de pasar en vacío;
+- la sintaxis de los scripts de shell (los `*.sh` y los que empiezan con un shebang de bash o sh) y de Python, sin escribir `.pyc`;
+- el encabezado de cada agente y cada skill: abre y cierra con `---` y trae `name` y `description`;
+- que cada especialista (todo agente que no sea `ag-a` ni `ag-b`) declare `tools` y no tenga `Agent` ni `Task`. Sin `tools`, un subagente hereda todas las herramientas;
+- que los enlaces relativos de los Markdown lleven a un archivo que existe dentro del repositorio. Lee los enlaces en línea y las definiciones de referencia, y saltea los bloques de código y el código en línea;
+- que no haya secretos con forma conocida: tokens de GitHub (`ghp_`, `gho_`, `ghu_`, `ghs_`, `ghr_`, `github_pat_`), claves de Anthropic (`sk-ant-`) y claves privadas PEM.
